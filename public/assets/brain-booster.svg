@@ -1,0 +1,9 @@
+<svg width="200" height="280" viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="280" fill="#1a1a1a" rx="12"/>
+  <circle cx="100" cy="90" r="45" fill="#e63946" opacity="0.9"/>
+  <path d="M70 90 Q100 55 130 90 Q100 125 70 90" fill="#c1121f"/>
+  <path d="M85 80 Q100 95 115 80" fill="#e63946" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="100" y="190" font-family="Poppins, sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Brain</text>
+  <text x="100" y="220" font-family="Poppins, sans-serif" font-size="22" font-weight="800" fill="#e63946" text-anchor="middle">Booster</text>
+  <text x="100" y="250" font-family="Hind Siliguri, sans-serif" font-size="14" fill="#b8b8b8" text-anchor="middle">Sadman Sadik</text>
+</svg>

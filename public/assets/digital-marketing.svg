@@ -1,0 +1,12 @@
+<svg width="200" height="280" viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="280" fill="#1a1a1a" rx="12"/>
+  <rect x="30" y="90" width="20" height="30" rx="3" fill="#e63946"/>
+  <rect x="60" y="70" width="20" height="50" rx="3" fill="#4a4a4a"/>
+  <rect x="90" y="100" width="20" height="20" rx="3" fill="#e63946"/>
+  <rect x="120" y="60" width="20" height="60" rx="3" fill="#4a4a4a"/>
+  <rect x="150" y="90" width="20" height="30" rx="3" fill="#e63946"/>
+  <text x="100" y="170" font-family="Poppins, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">Digital</text>
+  <text x="100" y="195" font-family="Poppins, sans-serif" font-size="16" font-weight="800" fill="#e63946" text-anchor="middle">Marketing</text>
+  <text x="100" y="225" font-family="Poppins, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Hacks</text>
+  <text x="100" y="255" font-family="Hind Siliguri, sans-serif" font-size="14" fill="#b8b8b8" text-anchor="middle">Sadman Sadik</text>
+</svg>
